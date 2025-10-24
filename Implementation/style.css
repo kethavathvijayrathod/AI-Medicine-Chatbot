@@ -1,0 +1,165 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensure consistent sizing */
+}
+
+/* Body Styling */
+body {
+    background: linear-gradient(45deg, #1d3b6b, #4caf50); /* Gradient background */
+    margin: 0;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    height: 600px;
+    margin: 60px auto;
+    display: flex; /* Flexbox for better alignment */
+    gap: 20px; /* Spacing between boxes */
+}
+
+/* Box1 (Medicine List) */
+.container .box1 {
+    width: 20%;
+    height: 100%;
+    border: 2px solid #fff;
+    overflow-y: scroll; /* Vertical scrolling for long content */
+    box-shadow: 2px 2px 18px 8px rgba(0, 0, 0, 0.3);
+    background-color: #e3f2fd;
+    border-radius: 8px;
+    padding: 10px; /* Add padding for inner spacing */
+    scrollbar-width: thin; /* Firefox Scrollbar */
+    scrollbar-color: #888 #e3f2fd; /* Firefox Scrollbar Colors */
+}
+
+/* Scrollbar Styling for Webkit */
+.container .box1::-webkit-scrollbar {
+    width: 10px;
+}
+.container .box1::-webkit-scrollbar-track {
+    background: #e3f2fd;
+}
+.container .box1::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 5px;
+    border: 3px solid #e3f2fd;
+}
+
+/* Box1 Headers */
+.container .box1 h4 {
+    text-align: center;
+    padding: 10px 0;
+    color: #2c3e50;
+    font-family: Arial, sans-serif;
+    cursor: pointer; /* Pointer cursor for hover effect */
+}
+
+/* Hover Effect for Box1 Headers */
+.container .box1 h4:hover {
+    color: #1abc9c;
+    transform: scale(1.1); /* Slight scaling effect */
+    transition: color 0.3s, transform 0.3s; /* Smooth transition */
+}
+
+/* Box2 (Chatbot Area) */
+.container .box2 {
+    width: 70%;
+    height: 100%;
+    border: 2px solid #fff;
+    box-shadow: 2px 2px 18px 8px rgba(0, 0, 0, 0.3);
+    background-color: #e8f5e9;
+    border-radius: 8px;
+    padding: 20px; /* Add padding for spacing */
+}
+
+/* Box2 Header */
+.container .box2 header {
+    text-align: center;
+    padding: 20px 0;
+    color: #388e3c;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 24px;
+}
+
+/* Hover Effect for Box2 Header */
+.container .box2 header:hover {
+    color: #fff;
+    transition: color 0.3s;
+}
+
+/* Message Display Area */
+.container .box2 .myclass {
+    background-color: #c8e6c9;
+    padding: 20px;
+    margin: 30px auto;
+    height: 400px;
+    overflow-y: auto;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Input Area */
+.container .box2 .input-area {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center; /* Center alignment */
+    gap: 10px; /* Spacing between elements */
+    flex-wrap: wrap; /* Wrap elements for small screens */
+}
+
+/* Input Text Field */
+.container .box2 .input-area input[type="text"] {
+    text-align: center;
+    width: 60%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #f1f8e9;
+}
+
+/* Buttons */
+.container .box2 .input-area button {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Disabled Buttons */
+.container .box2 .input-area button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Medicine Image Area */
+.container .box2 .medicine-image img {
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Stack boxes vertically */
+        height: auto; /* Adjust height */
+    }
+
+    .container .box1, .container .box2 {
+        width: 100%; /* Full width for smaller screens */
+        height: auto;
+    }
+
+    .container .box2 .input-area input[type="text"] {
+        width: 80%; /* Adjust input field width */
+    }
+}
